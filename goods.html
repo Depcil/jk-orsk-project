@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>Планировки - ЖК Орск</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/custom.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-dark bg-dark-gray">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gold" href="index.html">
+                <i class="bi bi-building"></i> ЖК Орск
+            </a>
+            <div class="navbar-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-gold" href="goods.html">Планировки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="py-4 bg-darker-gray">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-0 text-gold">Планировки квартир</h1>
+        </div>
+    </section>
+
+    <!-- Фильтры -->
+    <section class="py-4 bg-dark-gray">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-4">
+                    <select class="form-select form-control-custom">
+                        <option>Все категории</option>
+                        <option>Квартиры</option>
+                        <option>Парковочные места</option>
+                        <option>Студии</option>
+                    </select>
+                </div>
+                <div class="col-4">
+                    <select class="form-select form-control-custom">
+                        <option>Любая площадь</option>
+                        <option>до 50 м²</option>
+                        <option>50-70 м²</option>
+                        <option>70+ м²</option>
+                    </select>
+                </div>
+                <div class="col-4">
+                    <select class="form-select form-control-custom">
+                        <option>Любая цена</option>
+                        <option>до 10 млн ₽</option>
+                        <option>10-15 млн ₽</option>
+                        <option>15+ млн ₽</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section class="py-5 bg-darker-gray">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Квартира 1 -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-house fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">1-комнатная квартира</h5>
+                            <p class="card-text text-white">
+                                <strong>Площадь:</strong> 42.7 м²<br>
+                                <strong>Этаж:</strong> 1-16<br>
+                                <strong>Планировка:</strong> Улучшенная
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">9 500 000 ₽</span>
+                                <button class="btn btn-sm btn-gold">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">Осталось: 15 квартир</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Квартира 2 -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-house-fill fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">2-комнатная квартира</h5>
+                            <p class="card-text text-white">
+                                <strong>Площадь:</strong> 58.3 м²<br>
+                                <strong>Этаж:</strong> 1-16<br>
+                                <strong>Планировка:</strong> Улучшенная
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">11 200 000 ₽</span>
+                                <button class="btn btn-sm btn-gold">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">Осталось: 8 квартир</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Квартира 3 -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-building fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">3-комнатная квартира</h5>
+                            <p class="card-text text-white">
+                                <strong>Площадь:</strong> 75.4 м²<br>
+                                <strong>Этаж:</strong> 1-16<br>
+                                <strong>Планировка:</strong> Улучшенная
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">13 900 000 ₽</span>
+                                <button class="btn btn-sm btn-gold">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">Осталось: 4 квартиры</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Парковочное место -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-car-front fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">Парковочное место</h5>
+                            <p class="card-text text-white">
+                                <strong>Тип:</strong> Подземное<br>
+                                <strong>Размер:</strong> 2.5 x 5.0 м<br>
+                                <strong>Этаж:</strong> -1
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">850 000 ₽</span>
+                                <button class="btn btn-sm btn-gold">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">Осталось: 25 мест</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Студия -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-box fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">Студия</h5>
+                            <p class="card-text text-white">
+                                <strong>Площадь:</strong> 35 м²<br>
+                                <strong>Этаж:</strong> 1-16<br>
+                                <strong>Тип:</strong> Студия-лофт
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">7 200 000 ₽</span>
+                                <button class="btn btn-sm btn-gold">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">Осталось: 12 студий</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дизайн-проект -->
+                <div class="col-lg-4 col-6">
+                    <div class="card h-100 card-custom">
+                        <div class="p-4 text-center bg-gold">
+                            <i class="bi bi-palette fs-1 text-darker-gray"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">Дизайн-проект</h5>
+                            <p class="card-text text-white">
+                                <strong>Тип:</strong> Индивидуальный<br>
+                                <strong>Включено:</strong> 3D визуализация<br>
+                                <strong>Срок:</strong> 2 недели
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold">БЕСПЛАТНО</span>
+                                <button class="btn btn-sm btn-gold">Получить</button>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-darker-gray">
+                            <small class="text-gold">При покупке квартиры</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Пагинация -->
+    <section class="py-4 bg-dark-gray">
+        <div class="container">
+            <nav aria-label="Навигация по страницам">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link page-link-custom" href="#" tabindex="-1">Предыдущая</a>
+                    </li>
+                    <li class="page-item active">
+                        <a class="page-link page-link-custom" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link page-link-custom" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link page-link-custom" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link page-link-custom" href="#">Следующая</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Форма заказа -->
+    <section class="py-5 bg-darker-gray">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-8">
+                    <div class="card card-custom">
+                        <div class="card-header text-center card-header-gold">
+                            <h4 class="mb-0">Заказать консультацию</h4>
+                        </div>
+                        <div class="card-body">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-6">
+                                        <label class="form-label text-gold">Ваше имя</label>
+                                        <input type="text" class="form-control form-control-custom" placeholder="Введите имя">
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="form-label text-gold">Телефон</label>
+                                        <input type="tel" class="form-control form-control-custom" placeholder="+7 (___) ___-__-__">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label text-gold">Интересующий товар</label>
+                                        <select class="form-select form-control-custom">
+                                            <option>Выберите товар</option>
+                                            <option>1-комнатная квартира</option>
+                                            <option>2-комнатная квартира</option>
+                                            <option>3-комнатная квартира</option>
+                                            <option>Парковочное место</option>
+                                            <option>Студия</option>
+                                            <option>Дизайн-проект</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label text-gold">Комментарий</label>
+                                        <textarea class="form-control form-control-custom" rows="3" placeholder="Ваши вопросы или пожелания"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn w-100 btn-gold">Заказать консультацию</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="py-4 bg-dark-gray">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <h5 class="text-gold">Контакты</h5>
+                    <p class="text-white"><i class="bi bi-telephone"></i> +7 777 777 77 77</p>
+                    <p class="text-white"><i class="bi bi-envelope"></i> info@zhk-orsk.ru</p>
+                </div>
+                <div class="col-6 text-md-end">
+                    <p class="text-gold">&copy; 2025 ЖК Орск. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

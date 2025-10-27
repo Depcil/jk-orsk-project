@@ -1,0 +1,113 @@
+/* Общие стили для ЖК Орск - только для компьютеров */
+:root {
+    --dark-gray: #404040;
+    --darker-gray: #2a2a2a;
+    --gold: #b8860b;
+    --white: #ffffff;
+}
+
+/* Цветовые классы */
+.bg-dark-gray { background-color: var(--dark-gray) !important; }
+.bg-darker-gray { background-color: var(--darker-gray) !important; }
+.bg-gold { background-color: var(--gold) !important; }
+.text-gold { color: var(--gold) !important; }
+.text-white { color: var(--white) !important; }
+.text-darker-gray { color: var(--darker-gray) !important; }
+.border-gold { border-color: var(--gold) !important; }
+
+/* Кнопки */
+.btn-gold {
+    background-color: var(--gold);
+    color: var(--darker-gray);
+    border: none;
+}
+
+.btn-gold:hover {
+    background-color: #a67c0a;
+    color: var(--darker-gray);
+}
+
+.btn-outline-gold {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--gold);
+    color: var(--darker-gray);
+}
+
+/* Формы */
+.form-control-custom {
+    background-color: var(--darker-gray);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+.form-control-custom:focus {
+    background-color: var(--darker-gray);
+    border-color: var(--gold);
+    color: var(--white);
+    box-shadow: 0 0 0 0.2rem rgba(184, 134, 11, 0.25);
+}
+
+/* Карточки */
+.card-custom {
+    background-color: var(--dark-gray);
+    border-color: var(--gold);
+}
+
+.card-header-gold {
+    background-color: var(--gold);
+    color: var(--darker-gray);
+}
+
+/* Иконки */
+.icon-gold {
+    color: var(--gold);
+}
+
+/* Пагинация */
+.page-link-custom {
+    background-color: var(--darker-gray);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+.page-link-custom:hover {
+    background-color: var(--gold);
+    color: var(--darker-gray);
+}
+
+.page-item.active .page-link-custom {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--darker-gray);
+}
+
+/* Навигация */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Фиксированные размеры для компьютеров */
+.container {
+    max-width: 1200px;
+}
+
+.navbar {
+    padding: 1rem 0;
+}
+
+.btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.25rem;
+}
+
+.display-4 {
+    font-size: 2.5rem;
+}
+
+.display-5 {
+    font-size: 2rem;
+}

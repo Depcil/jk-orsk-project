@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>Контакты - ЖК Орск</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/custom.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-dark bg-dark-gray">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gold" href="index.html">
+                <i class="bi bi-building"></i> ЖК Орск
+            </a>
+            <div class="navbar-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="goods.html">Планировки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-gold" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="py-4 bg-darker-gray">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-0 text-gold">Контакты</h1>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <section class="py-5 bg-darker-gray">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Контактная информация -->
+                <div class="col-6">
+                    <h2 class="mb-4 text-gold">Контактная информация</h2>
+                    
+                    <!-- Адрес -->
+                    <div class="card mb-4 card-custom">
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">
+                                <i class="bi bi-geo-alt icon-gold"></i> Адрес офиса продаж
+                            </h5>
+                            <p class="card-text text-white">
+                                Москва, ул. Довженко 8к1<br>
+                                Жилой квартал «Орск»
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Телефоны -->
+                    <div class="card mb-4 card-custom">
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">
+                                <i class="bi bi-telephone icon-gold"></i> Телефоны
+                            </h5>
+                            <p class="card-text text-white">
+                                <strong>Основной:</strong> +7 777 777 77 77<br>
+                                <strong>Мобильный:</strong> +7 777 777 77 77<br>
+                                <strong>Бесплатный:</strong> 8 (800) 123-45-67
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="card mb-4 card-custom">
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">
+                                <i class="bi bi-envelope icon-gold"></i> Электронная почта
+                            </h5>
+                            <p class="card-text text-white">
+                                <strong>Общие вопросы:</strong> info@zhk-orsk.ru<br>
+                                <strong>Продажи:</strong> sales@zhk-orsk.ru<br>
+                                <strong>Техподдержка:</strong> support@zhk-orsk.ru
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Режим работы -->
+                    <div class="card card-custom">
+                        <div class="card-body">
+                            <h5 class="card-title text-gold">
+                                <i class="bi bi-clock icon-gold"></i> Режим работы
+                            </h5>
+                            <p class="card-text text-white">
+                                <strong>Пн-Пт:</strong> 9:00 - 20:00<br>
+                                <strong>Сб:</strong> 10:00 - 18:00<br>
+                                <strong>Вс:</strong> 10:00 - 16:00
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div class="col-6">
+                    <h2 class="mb-4 text-gold">Форма обратной связи</h2>
+                    <div class="card card-custom">
+                        <div class="card-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label text-gold">Ваше имя *</label>
+                                    <input type="text" class="form-control form-control-custom" placeholder="Введите ваше имя" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label text-gold">Телефон *</label>
+                                    <input type="tel" class="form-control form-control-custom" placeholder="+7 (___) ___-__-__" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label text-gold">Email</label>
+                                    <input type="email" class="form-control form-control-custom" placeholder="example@email.com">
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label text-gold">Тема обращения</label>
+                                    <select class="form-select form-control-custom">
+                                        <option>Выберите тему</option>
+                                        <option>Просмотр квартир</option>
+                                        <option>Ипотечные программы</option>
+                                        <option>Трейд-ин</option>
+                                        <option>Дизайн-проект</option>
+                                        <option>Другое</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label text-gold">Сообщение</label>
+                                    <textarea class="form-control form-control-custom" rows="4" placeholder="Опишите ваш вопрос или пожелания..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn w-100 btn-gold">
+                                    <i class="bi bi-send"></i> Отправить сообщение
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта (заглушка) -->
+    <section class="py-5 bg-dark-gray">
+        <div class="container">
+            <h2 class="text-center mb-4 text-gold">Как нас найти?</h2>
+            <div class="row justify-content-center">
+                <div class="col-8">
+                    <div class="card bg-darker-gray border-gold">
+                        <div class="card-body text-center p-5">
+                            <i class="bi bi-map fs-1 mb-3 icon-gold"></i>
+                            <h5 class="text-gold">Карта расположения</h5>
+                            <p class="text-white">Москва, ул. Довженко 8к1</p>
+                            <p class="text-white">Рядом с метро "Преображенская площадь"</p>
+                            <button class="btn btn-gold">Открыть в Яндекс.Картах</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Социальные сети -->
+    <section class="py-5 bg-darker-gray">
+        <div class="container">
+            <h2 class="text-center mb-4 text-gold">Мы в социальных сетях</h2>
+            <div class="row justify-content-center">
+                <div class="col-6">
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#" class="btn btn-gold">
+                            <i class="bi bi-telegram"></i> Telegram
+                        </a>
+                        <a href="#" class="btn btn-gold">
+                            <i class="bi bi-vk"></i> VKontakte
+                        </a>
+                        <a href="#" class="btn btn-gold">
+                            <i class="bi bi-instagram"></i> Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="py-4 bg-dark-gray">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="text-gold">ЖК Орск</h5>
+                    <p class="text-white">Современные квартиры на набережной</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-gold">&copy; 2025 ЖК Орск. Все права защищены.</p>
+                    <p class="text-white">Телефон: +7 777 777 77 77</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

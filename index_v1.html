@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЖК Орск - Квартиры на набережной</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="main-navigation">
+            <div class="nav-brand">
+                <h1>ЖК Орск</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#apartments">Квартиры</a>
+                <a href="#layouts">Планировки</a>
+                <a href="#developer">О застройщике</a>
+                <a href="pages/contacts.html">Контакты</a>
+            </div>
+        </nav>
+        
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="main-title">ЖК Орск</h1>
+                <h2 class="main-subtitle">Квартира в центре Москвы с видом на парк и природу</h2>
+                <p class="completion-date">Дом построен, ключи в октябре 2048</p>
+                
+                <ul class="features-list">
+                    <li>Рядом с Москва-Сити</li>
+                    <li>Дом монолитный по индивидуальному проекту</li>
+                    <li>Безбарьерный двор без машин, с усиленным подземным паркингом</li>
+                    <li>Дизайн проект квартиры в подарок!</li>
+                </ul>
+                
+                <button class="cta-button">Подобрать квартиру</button>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">Изображение комплекса</div>
+            </div>
+        </header>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <h3>Что говорят счастливые обладатели квартир?</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-image">Фото клиента</div>
+                    <p class="testimonial-text">Отличное место для жизни с детьми...</p>
+                    <button class="testimonial-button">Открыть полный отзыв</button>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-image">Фото клиента</div>
+                    <p class="testimonial-text">Прекрасная инфраструктура рядом...</p>
+                    <button class="testimonial-button">Открыть полный отзыв</button>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-image">Фото клиента</div>
+                    <p class="testimonial-text">Удобное расположение и транспорт...</p>
+                    <button class="testimonial-button">Открыть полный отзыв</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apartment Viewing Section -->
+        <section class="apartment-viewing">
+            <h3>Запишитесь на просмотр квартиры в удобное время</h3>
+            <form class="viewing-form">
+                <input type="tel" placeholder="Введите телефон" required>
+                <input type="date" required>
+                <button type="submit">Записаться</button>
+            </form>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location">
+            <h3>Как нас найти?</h3>
+            <div class="map-container">
+                <div class="map-placeholder">Карта</div>
+            </div>
+            <div class="address-info">
+                <p><strong>Адрес:</strong> Жилой квартал «Орск» расположен по адресу: Москва, ул. Довженко к.1</p>
+                <p>Удобные выезды на Кутузовский проспект и ТТК</p>
+                <input type="text" placeholder="Путь с официальной информацией">
+            </div>
+        </section>
+
+        <!-- Mortgage Section -->
+        <section class="mortgage-section">
+            <h3>Получите персональный расчет по ипотеке или трейд ин</h3>
+            <div class="mortgage-tabs">
+                <button class="tab-button active" data-tab="mortgage">Ипотека</button>
+                <button class="tab-button" data-tab="tradein">Трейд ин и отсрочка</button>
+            </div>
+            
+            <div class="tab-content active" id="mortgage">
+                <p>Ипотека от 150% и Одобрение 10 банков на ваш выбор. Выберите банк и получите расчет для вас без справок.</p>
+                <button class="calculation-button">Получить расчет</button>
+            </div>
+            
+            <div class="tab-content" id="tradein">
+                <p>Быстрая реализация по рыночной цене вашей квартиры на вторичном рынке и приобретение нового жилья в ЖК Орск</p>
+                <button class="calculation-button">Получить предложение</button>
+            </div>
+            
+            <div class="promotions">
+                <p>Скидки до 2 млн на квартиры, машиноместа и кладовки для тех кто готов к быстрой сделке</p>
+                <button class="promotions-button">Узнать о всех акциях</button>
+            </div>
+            
+            <div class="partner-banks">
+                <h4>Банки-партнеры</h4>
+                <div class="banks-grid">
+                    <div class="bank-logo">Сбербанк</div>
+                    <div class="bank-logo">ВТБ</div>
+                    <div class="bank-logo">Альфа-Банк</div>
+                    <div class="bank-logo">Газпромбанк</div>
+                    <div class="bank-logo">Россельхозбанк</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Complex Description -->
+        <section class="complex-description">
+            <h3>Живите в продуманном до мелочей жилом комплексе в эко-районе Москвы</h3>
+            <div class="description-content">
+                <div class="description-image">
+                    <div class="image-placeholder">Фото комплекса</div>
+                </div>
+                <div class="description-text">
+                    <p>ЖК Орск расположен в одном из самых экологически чистых районов Москвы. Комплекс окружен парковыми зонами и находится в непосредственной близости от природных заповедников.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Section -->
+        <section class="safety-section">
+            <h3>Абсолютная безопасность для вас и ваших детей</h3>
+            <div class="safety-content">
+                <div class="safety-image">
+                    <div class="image-placeholder">Фото безопасности</div>
+                </div>
+                <div class="safety-text">
+                    <p>Круглосуточная охрана, система видеонаблюдения, контролируемый доступ в жилые зоны. Безопасная среда для всей семьи.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Views Section -->
+        <section class="views-section">
+            <h3>Потрясающий вид на город и близость с природой</h3>
+            <div class="views-content">
+                <div class="views-image">
+                    <div class="image-placeholder">Фото видов</div>
+                </div>
+                <div class="views-text">
+                    <p>Панорамные виды на городской пейзаж и природные зоны. Большие окна и балконы для наслаждения красотой окружающей природы.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infrastructure Section -->
+        <section class="infrastructure-section">
+            <h3>Инфраструктура для жизни: магазины, фитнес, детские сады и школы</h3>
+            <div class="infrastructure-grid">
+                <div class="infrastructure-item">
+                    <div class="infrastructure-icon">Детские сады</div>
+                </div>
+                <div class="infrastructure-item">
+                    <div class="infrastructure-icon">Школы</div>
+                </div>
+                <div class="infrastructure-item">
+                    <div class="infrastructure-icon">Фитнес-центр с бассейном</div>
+                </div>
+                <div class="infrastructure-item">
+                    <div class="infrastructure-icon">Стадионы</div>
+                </div>
+                <div class="infrastructure-item">
+                    <div class="infrastructure-icon">Магазины в шаговой доступности</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weekly Sales Section -->
+        <section class="weekly-sales">
+            <h3>Каждую неделю продается минимум 1 квартира в комплексе</h3>
+            <p>Получить подборку свободных квартир по вашим требованиям</p>
+            <form class="apartment-selection-form">
+                <select>
+                    <option>Выберите количество комнат</option>
+                    <option>1 комната</option>
+                    <option>2 комнаты</option>
+                    <option>3 комнаты</option>
+                </select>
+                <select>
+                    <option>Выберите этаж</option>
+                    <option>1-5 этаж</option>
+                    <option>6-10 этаж</option>
+                    <option>11-15 этаж</option>
+                    <option>16+ этаж</option>
+                </select>
+                <input type="tel" placeholder="Введите телефон" required>
+                <button type="submit">Получить подборку</button>
+            </form>
+        </section>
+
+        <!-- Apartment Layouts Section -->
+        <section class="apartment-layouts">
+            <h3>3 секции корпуса: в каждом просторные квартиры с большими кухнями и панорамным остеклением лоджии</h3>
+            <div class="layouts-content">
+                <div class="layouts-image">
+                    <div class="image-placeholder">Фото планировок</div>
+                </div>
+                <div class="layouts-info">
+                    <p>Переменная этажность: 16-20-18 эт.</p>
+                    <p>Площадь квартир: 42,7 - 98,8 м²</p>
+                    <a href="pages/layouts.html" class="layouts-button">Смотреть планировки</a>
+                </div>
+            </div>
+            
+            <div class="layout-selection">
+                <h4>Выберите количество комнат и оцените удобство планировки</h4>
+                <div class="room-tabs">
+                    <button class="room-tab active" data-room="1">1 комнатные</button>
+                    <button class="room-tab" data-room="2">2 комнатные</button>
+                    <button class="room-tab" data-room="3">3 комнатные</button>
+                </div>
+                
+                <div class="apartments-grid">
+                    <div class="apartment-card">
+                        <div class="apartment-image">Планировка 1</div>
+                        <div class="apartment-info">
+                            <p>Секция 1</p>
+                            <p>Площадь: 42.76 м²</p>
+                            <p>Этаж: 16/18</p>
+                            <button class="view-layout">Смотреть планировки</button>
+                            <button class="individual-offer">Оставить индивидуальное предложение</button>
+                            <p class="apartments-left">Осталось 15 квартир</p>
+                        </div>
+                    </div>
+                    <div class="apartment-card">
+                        <div class="apartment-image">Планировка 2</div>
+                        <div class="apartment-info">
+                            <p>Секция 2</p>
+                            <p>Площадь: 58.32 м²</p>
+                            <p>Этаж: 16/18</p>
+                            <button class="view-layout">Смотреть планировки</button>
+                            <button class="individual-offer">Оставить индивидуальное предложение</button>
+                            <p class="apartments-left">Осталось 8 квартир</p>
+                        </div>
+                    </div>
+                    <div class="apartment-card">
+                        <div class="apartment-image">Планировка 3</div>
+                        <div class="apartment-info">
+                            <p>Секция 3</p>
+                            <p>Площадь: 75.45 м²</p>
+                            <p>Этаж: 16/18</p>
+                            <button class="view-layout">Смотреть планировки</button>
+                            <button class="individual-offer">Оставить индивидуальное предложение</button>
+                            <p class="apartments-left">Осталось 12 квартир</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Project Promotion -->
+        <section class="design-promotion">
+            <h3>Акция: «индивидуальный дизайн проект в подарок»!</h3>
+            <div class="promotion-content">
+                <div class="promotion-image">
+                    <div class="image-placeholder">Фото дизайн-проекта</div>
+                </div>
+                <div class="promotion-text">
+                    <p>При покупке квартиры в ЖК Орск вы получаете индивидуальный дизайн-проект интерьера в подарок от наших партнеров!</p>
+                    <form class="promotion-form">
+                        <input type="tel" placeholder="Введите телефон" required>
+                        <button type="submit">Получить дизайн-проект</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Developer Information -->
+        <section class="developer-info">
+            <h3>Застройщик с безупречной репутацией с 1995 года</h3>
+            <div class="developer-content">
+                <div class="developer-text">
+                    <p>Застройщик "Главстрой Девелопмент" - компания с многолетним опытом строительства жилых комплексов премиум-класса.</p>
+                </div>
+                <div class="developer-projects">
+                    <div class="project-image">Проект 1</div>
+                    <div class="project-image">Проект 2</div>
+                    <div class="project-image">Проект 3</div>
+                </div>
+                <a href="pages/developer.html" class="documentation-button">Получить полный пакет документации</a>
+            </div>
+        </section>
+
+        <!-- Construction Stages -->
+        <section class="construction-stages">
+            <h3>Этапы строительства: выдача ключей в октябре 2024 года</h3>
+            <div class="stages-content">
+                <div class="stages-image">
+                    <div class="image-placeholder">Фото строительства</div>
+                </div>
+                <div class="stages-text">
+                    <p>Дом построен, идет выдача ключей и благоустройство территории</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Сентябрь 2024</div>
+                        <div class="timeline-image">Фото этапа</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Август 2024</div>
+                        <div class="timeline-image">Фото этапа</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
